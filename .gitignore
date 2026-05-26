@@ -1,0 +1,29 @@
+# Файл: .gitignore
+
+# Результаты сборки .NET
+bin/
+obj/
+TestResults/
+
+# Visual Studio и Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Логи и временные файлы приложения
+*.log
+error.log
+
+# Пользовательские данные финансового трекера
+операции.json
+transactions.json
+отчет_*.txt
+report_*.txt
+
+# Системные файлы
+Thumbs.db
+Desktop.ini
+.DS_Store
